@@ -126,7 +126,7 @@ Rider Rank Score =
 
 ## 🔍 Data Quality Notes
 
-- The dataset is **synthetic** (Uber-style, Delhi NCR). Fare shows no relationship with distance (correlation ≈ 0.006), and averages are almost identical across vehicle types. The insights therefore focus on volume, status and behaviour patterns rather than pricing.
+- The dataset is from **Maven Analytics** (Uber-style, Delhi NCR). Fare shows no relationship with distance (correlation ≈ 0.006), and averages are almost identical across vehicle types. The insights therefore focus on volume, status and behaviour patterns rather than pricing.
 - **1,233 Booking IDs are reused** across different bookings. A distinct count would undercount completed trips (92,551 instead of 93,000), so bookings are counted by rows.
 - The original tutorial dashboard this project started from had several issues (total distance labelled as average, rating counts shown instead of averages, eBike missing). These were corrected here.
 
